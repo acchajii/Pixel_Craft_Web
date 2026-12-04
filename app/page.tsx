@@ -28,6 +28,10 @@ export default function Home() {
                 ? "https://clinic-web-portfolio.onrender.com"
                 : title.includes("travel") || title.includes("tourism")
                 ? "https://travel-website-zjc1.onrender.com"
+                : title.includes("business") || title.includes("interior")
+                ? "https://luxenext-interiors-demo.onrender.com"
+                : title.includes("e-commerce") || title.includes("ecommerce") || title.includes("shop")
+                ? "https://electrohub-ecommerce-demo.onrender.com"
                 : null;
 
             return (
