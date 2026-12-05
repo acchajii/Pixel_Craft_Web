@@ -30,8 +30,14 @@ export default function Home() {
                 ? "https://travel-website-zjc1.onrender.com"
                 : title.includes("business") || title.includes("interior")
                 ? "https://luxenext-interiors-demo.onrender.com"
-                : title.includes("e-commerce") || title.includes("ecommerce") || title.includes("shop")
+                : title.includes("e-commerce") ||
+                  title.includes("ecommerce") ||
+                  title.includes("online store") ||
+                  title.includes("electronics")
                 ? "https://electrohub-ecommerce-demo.onrender.com"
+                : title.includes("custom web app") ||
+                  title.includes("web application")
+                ? "https://retailflow-demo-website.onrender.com"
                 : null;
 
             return (
@@ -40,8 +46,14 @@ export default function Home() {
                   href={demoUrl || undefined}
                   target={demoUrl ? "_blank" : undefined}
                   rel={demoUrl ? "noopener noreferrer" : undefined}
-                  className={demoUrl ? "block h-full cursor-pointer" : "block h-full"}
-                  aria-label={demoUrl ? `View ${s.title} demo` : undefined}
+                  className={
+                    demoUrl
+                      ? "block h-full cursor-pointer"
+                      : "block h-full"
+                  }
+                  aria-label={
+                    demoUrl ? `View ${s.title} demo` : undefined
+                  }
                 >
                   <SpotlightCard className="h-full">
                     <h3 className="relative text-lg font-medium">
@@ -80,9 +92,11 @@ export default function Home() {
                   <span className="text-sm text-volt">
                     Step {i + 1}
                   </span>
+
                   <h3 className="mt-1 text-lg font-medium">
                     {p.title}
                   </h3>
+
                   <p className="mt-2 text-sm text-white/65">
                     {p.text}
                   </p>
@@ -98,13 +112,16 @@ export default function Home() {
           aria-hidden
           className="hero-glow absolute -inset-10 -z-10 opacity-70"
         />
+
         <Reveal>
           <h2 className="text-glow text-3xl font-semibold md:text-5xl">
             Tell us about your next website
           </h2>
+
           <p className="mx-auto mt-4 max-w-md text-white/70">
             Send a short enquiry and we will reply with next steps.
           </p>
+
           <Link
             href="/contact"
             className="btn-glow mt-8 inline-block rounded-full bg-volt px-8 py-3 font-medium"
